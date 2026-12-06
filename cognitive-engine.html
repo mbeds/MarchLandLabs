@@ -4,7 +4,7 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Cognitive Engine Project | Marchland Labs | AI and Cyber Research</title>
-    <meta name="description" content="Project overview for the Marchland Labs Cognitive Engine—spatial graph memory, adaptive state organisation, verifiable retrieval, and local/edge execution led by Matthew Beddoes.">
+    <meta name="description" content="Project overview for the Marchland Labs Cognitive Engine—spatial graph memory, embedded & edge deployment, adaptive state organisation, and verifiable retrieval led by Matthew Beddoes.">
     <link rel="canonical" href="https://www.marchlandlabs.online/cognitive-engine.html" />
     <script src="https://cdn.tailwindcss.com"></script>
     <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
@@ -26,14 +26,15 @@
             <nav aria-label="Primary Navigation" class="hidden md:flex items-center gap-6 text-sm font-medium text-[#a1a1aa]">
                 <a href="./index.html#research" class="hover:text-white transition">Research</a>
                 <a href="./cognitive-engine.html" class="text-white transition">Cognitive Engine</a>
+                <a href="#embedded" class="hover:text-white transition">Embedded &amp; Edge</a>
                 <a href="./index.html#faq" class="hover:text-white transition">FAQ</a>
                 <a href="./index.html#ecosystem" class="hover:text-white transition">Ecosystem</a>
             </nav>
             <div class="flex items-center gap-2.5">
-                <a href="./index.html" class="border border-[#27272a] hover:border-red-500/60 text-slate-200 text-xs font-semibold px-3.5 py-2 rounded transition">
-                    &larr; Home
+                <a href="https://cognative.marchlandlabs.online" target="_blank" rel="noopener noreferrer" class="border border-[#27272a] hover:border-red-500/60 text-slate-200 text-xs font-semibold px-3.5 py-2 rounded transition">
+                    Sign In <span class="text-[#a1a1aa] font-normal">(Invite Only)</span>
                 </a>
-                <a href="mailto:matthew@business-analytica.com" class="bg-red-600 text-white text-xs font-bold uppercase tracking-wider px-4 py-2 rounded hover:bg-red-700 transition shadow-sm">
+                <a href="mailto:matthew@marchlandlabs.online" class="bg-red-600 text-white text-xs font-bold uppercase tracking-wider px-4 py-2 rounded hover:bg-red-700 transition shadow-sm">
                     Contact R&amp;D
                 </a>
             </div>
@@ -49,14 +50,22 @@
             <h1 class="text-4xl md:text-5xl font-extrabold tracking-tight mb-5 leading-tight">
                 Cognitive <span class="text-red-600">Engine</span>
             </h1>
-            <p class="text-lg text-[#a1a1aa] max-w-2xl leading-relaxed font-light">
-                An inspectable, self-organising graph memory and reasoning engine designed for local and edge execution—combining spatial geometry, relationship structure, and bounded state adaptation without cloud lock-in.
+            <p class="text-lg text-[#a1a1aa] max-w-2xl mb-8 leading-relaxed font-light">
+                An inspectable, self-organising graph memory and reasoning engine engineered to fit on embedded systems as well as workstation and server hosts—combining spatial geometry, relationship structure, and bounded state adaptation without cloud lock-in.
             </p>
+            <div class="flex flex-wrap gap-3">
+                <a href="https://cognative.marchlandlabs.online" target="_blank" rel="noopener noreferrer" class="bg-red-600 text-white text-xs font-bold uppercase tracking-wider px-5 py-2.5 rounded hover:bg-red-700 transition">
+                    Sign In to Cognitive Engine <span class="normal-case font-normal opacity-90">(Contact for Invite)</span>
+                </a>
+                <a href="mailto:matthew@marchlandlabs.online?subject=Cognitive%20Engine%20Invite%20Request" class="bg-[#18181b] text-slate-200 border border-[#27272a] hover:border-slate-500 text-xs font-semibold uppercase tracking-wider px-5 py-2.5 rounded transition">
+                    Request Invite via Email
+                </a>
+            </div>
         </div>
     </section>
 
     <!-- Core Architecture Pillars -->
-    <main class="max-w-5xl mx-auto px-6 py-16 space-y-12">
+    <main class="max-w-5xl mx-auto px-6 py-16 space-y-16">
         <div class="grid md:grid-cols-2 gap-6">
             <div class="bg-[#18181b] border border-[#27272a] rounded-xl p-7">
                 <h2 class="text-lg font-bold text-white mb-2">Spatial &amp; Relational Memory</h2>
@@ -71,34 +80,74 @@
                 </p>
             </div>
             <div class="bg-[#18181b] border border-[#27272a] rounded-xl p-7">
-                <h2 class="text-lg font-bold text-white mb-2">Edge &amp; Local Runtime Footprint</h2>
+                <h2 class="text-lg font-bold text-white mb-2">Embedded &amp; Edge Runtime Footprint</h2>
                 <p class="text-sm text-[#a1a1aa] leading-relaxed">
-                    Built to run on sovereign hardware—from workstation environments to resource-constrained edge nodes—alongside local Small Language Models and tool connectors.
+                    Designed with a lean, predictable resource profile so the core engine runs natively on constrained embedded boards, portable field terminals, and compact edge nodes.
                 </p>
             </div>
             <div class="bg-[#18181b] border border-[#27272a] rounded-xl p-7">
                 <h2 class="text-lg font-bold text-white mb-2">Cyber-Hardened Boundaries</h2>
                 <p class="text-sm text-[#a1a1aa] leading-relaxed">
-                    Designed around local data residency, strict access and egress boundaries, and isolated tool execution to minimise attack surface and external leakage.
+                    Built around local data residency, strict access and egress boundaries, and isolated tool execution to minimise attack surface and external leakage.
                 </p>
             </div>
         </div>
 
+        <!-- Embedded & Edge Deployment Section -->
+        <section id="embedded" class="bg-[#18181b] border border-[#27272a] rounded-xl p-8 space-y-6">
+            <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-2 border-b border-[#27272a] pb-4">
+                <div>
+                    <span class="text-[11px] font-bold uppercase tracking-wider text-red-500 mono">Deployment Architecture</span>
+                    <h2 class="text-2xl font-bold text-white mt-1">Built for Embedded &amp; Edge Systems</h2>
+                </div>
+                <span class="text-xs font-mono text-[#a1a1aa]">Low Footprint &bull; Offline-First</span>
+            </div>
+
+            <p class="text-sm text-[#a1a1aa] leading-relaxed">
+                Unlike heavy cloud-bound vector clusters, the Cognitive Engine is engineered to fit directly onto embedded systems and compact edge hardware—enabling autonomous local memory, spatial indexing, and deterministic state tracking in disconnected or bandwidth-constrained environments.
+            </p>
+
+            <div class="grid md:grid-cols-3 gap-5 pt-2">
+                <div class="bg-[#0f0f10] border border-[#27272a] rounded-lg p-5">
+                    <h3 class="text-sm font-bold text-white mb-2">Bounded Memory Profile</h3>
+                    <p class="text-xs text-[#a1a1aa] leading-relaxed">
+                        Deterministic state structures and bounded graph neighborhoods keep RAM and storage overhead predictable on resource-constrained embedded boards.
+                    </p>
+                </div>
+                <div class="bg-[#0f0f10] border border-[#27272a] rounded-lg p-5">
+                    <h3 class="text-sm font-bold text-white mb-2">Air-Gapped &amp; Field Operation</h3>
+                    <p class="text-xs text-[#a1a1aa] leading-relaxed">
+                        Operates completely offline with zero external API dependencies—allowing field nodes, mobile terminals, and isolated sensors to ingest and query locally.
+                    </p>
+                </div>
+                <div class="bg-[#0f0f10] border border-[#27272a] rounded-lg p-5">
+                    <h3 class="text-sm font-bold text-white mb-2">Edge-to-Host Continuity</h3>
+                    <p class="text-xs text-[#a1a1aa] leading-relaxed">
+                        The same core engine scales seamlessly from compact embedded devices up to workstation and hosted environments without changing data or graph semantics.
+                    </p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Invite & Access CTA -->
         <div class="bg-[#18181b] border border-[#27272a] rounded-xl p-8 flex flex-col sm:flex-row sm:items-center justify-between gap-6">
             <div>
-                <h2 class="text-lg font-bold text-white mb-1">Research &amp; Collaboration Enquiries</h2>
+                <h2 class="text-lg font-bold text-white mb-1">Access &amp; Research Enquiries</h2>
                 <p class="text-sm text-[#a1a1aa]">
-                    Reach out via email, Signal, or WhatsApp for research notes, architecture discussions, or collaboration.
+                    Cognitive Engine access is currently invite-only. Contact <a href="mailto:matthew@marchlandlabs.online" class="text-red-500 hover:underline">matthew@marchlandlabs.online</a> or message via Signal or WhatsApp to request an invite.
                 </p>
             </div>
             <div class="flex flex-wrap gap-3 shrink-0">
-                <a href="https://signal.me/#p/+447986903415" target="_blank" rel="noopener noreferrer" class="bg-red-600 text-white text-xs font-bold uppercase tracking-wider px-4 py-2.5 rounded hover:bg-red-700 transition">
+                <a href="https://cognative.marchlandlabs.online" target="_blank" rel="noopener noreferrer" class="bg-red-600 text-white text-xs font-bold uppercase tracking-wider px-4 py-2.5 rounded hover:bg-red-700 transition">
+                    Sign In
+                </a>
+                <a href="https://signal.me/#p/+447986903415" target="_blank" rel="noopener noreferrer" class="bg-[#0f0f10] text-slate-200 border border-[#27272a] hover:border-slate-500 text-xs font-semibold uppercase tracking-wider px-4 py-2.5 rounded transition">
                     Signal
                 </a>
                 <a href="https://wa.me/447986903415" target="_blank" rel="noopener noreferrer" class="bg-[#0f0f10] text-slate-200 border border-[#27272a] hover:border-slate-500 text-xs font-semibold uppercase tracking-wider px-4 py-2.5 rounded transition">
                     WhatsApp
                 </a>
-                <a href="mailto:matthew@business-analytica.com" class="bg-[#0f0f10] text-slate-200 border border-[#27272a] hover:border-slate-500 text-xs font-semibold uppercase tracking-wider px-4 py-2.5 rounded transition">
+                <a href="mailto:matthew@marchlandlabs.online" class="bg-[#0f0f10] text-slate-200 border border-[#27272a] hover:border-slate-500 text-xs font-semibold uppercase tracking-wider px-4 py-2.5 rounded transition">
                     Email
                 </a>
             </div>
@@ -109,9 +158,10 @@
     <footer class="border-t border-[#27272a] py-10 px-6 text-xs text-[#71717a]">
         <div class="max-w-5xl mx-auto flex flex-col sm:flex-row justify-between items-center gap-4">
             <div>&copy; 2026 Marchland Labs &bull; Led by Matthew Beddoes &bull; Telford, Shropshire, UK</div>
-            <div class="flex gap-6">
+            <div class="flex flex-wrap justify-center gap-6">
                 <a href="./index.html" class="hover:text-white transition">Home</a>
-                <a href="mailto:matthew@business-analytica.com" class="hover:text-white transition">Direct Email</a>
+                <a href="https://cognative.marchlandlabs.online" target="_blank" rel="noopener noreferrer" class="hover:text-white transition">Sign In (Invite Only)</a>
+                <a href="mailto:matthew@marchlandlabs.online" class="hover:text-white transition">matthew@marchlandlabs.online</a>
                 <a href="https://www.linkedin.com/in/matthewbeddoes/" target="_blank" rel="noopener noreferrer" class="hover:text-white transition">LinkedIn</a>
             </div>
         </div>
