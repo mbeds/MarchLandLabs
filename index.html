@@ -21,6 +21,19 @@
       "@context": "https://schema.org",
       "@graph": [
         {
+          "@type": "WebPage",
+          "@id": "https://www.marchlandlabs.online/#webpage",
+          "url": "https://www.marchlandlabs.online/",
+          "name": "Marchland Labs | AI and Cyber Research, Cognitive Engine & Edge AI",
+          "description": "Independent AI and cyber research lab led by Matthew Beddoes in Telford, Shropshire—specialising in the Cognitive Engine, verifiable AI, self-hosted privacy, Graph RAG, and edge Small Language Models.",
+          "about": {
+            "@id": "https://www.marchlandlabs.online/#organization"
+          },
+          "author": {
+            "@id": "https://www.marchlandlabs.online/#matthew-beddoes"
+          }
+        },
+        {
           "@type": "ResearchProject",
           "@id": "https://www.marchlandlabs.online/#organization",
           "name": "Marchland Labs",
@@ -40,6 +53,7 @@
             },
             "sameAs": [
               "https://www.linkedin.com/in/matthewbeddoes/",
+              "https://cognation.marchlandlabs.online/",
               "https://www.red-dragon-security.com/",
               "https://ukcybersecuritytesting.co.uk/",
               "https://www.business-analytica.com/"
@@ -54,13 +68,14 @@
           "areaServed": "United Kingdom",
           "contactPoint": {
             "@type": "ContactPoint",
-            "contactType": "research enquiries",
+            "contactType": "research enquiries and Cognitive Engine invites",
             "availableLanguage": "English",
-            "email": "matthew@business-analytica.com",
+            "email": "matthew@marchlandlabs.online",
             "url": "https://signal.me/#p/+447986903415",
-            "description": "Email matthew@business-analytica.com or use encrypted messaging via Signal or WhatsApp. Standard phone calls are not preferred."
+            "description": "Email matthew@marchlandlabs.online or use encrypted messaging via Signal or WhatsApp for research enquiries or Cognitive Engine invite requests. Standard phone calls are not preferred."
           },
           "sameAs": [
+            "https://cognation.marchlandlabs.online/",
             "https://www.red-dragon-security.com/",
             "https://ukcybersecuritytesting.co.uk/",
             "https://www.business-analytica.com/"
@@ -152,10 +167,10 @@
             },
             {
               "@type": "Question",
-              "name": "How can I reach Marchland Labs for research or collaboration enquiries?",
+              "name": "How can I reach Marchland Labs or request an invite to the Cognitive Engine?",
               "acceptedAnswer": {
                 "@type": "Answer",
-                "text": "You can email matthew@business-analytica.com or message Matthew Beddoes via Signal or WhatsApp (preferred over standard voice calls)."
+                "text": "You can email matthew@marchlandlabs.online or message Matthew Beddoes via Signal or WhatsApp (preferred over standard voice calls) for research enquiries or Cognitive Engine access invites at cognation.marchlandlabs.online."
               }
             }
           ]
@@ -190,10 +205,10 @@
                 <a href="https://www.linkedin.com/in/matthewbeddoes/" target="_blank" rel="noopener noreferrer" class="hover:text-white transition">LinkedIn</a>
             </nav>
             <div class="flex items-center gap-2.5">
-                <a href="https://signal.me/#p/+447986903415" target="_blank" rel="noopener noreferrer" class="hidden sm:inline-block border border-[#27272a] hover:border-red-500/60 text-slate-200 text-xs font-semibold px-3.5 py-2 rounded transition">
-                    Signal
+                <a href="https://cognation.marchlandlabs.online/" target="_blank" rel="noopener noreferrer" class="hidden sm:inline-block border border-[#27272a] hover:border-red-500/60 text-slate-200 text-xs font-semibold px-3.5 py-2 rounded transition" title="Invite-only portal — contact matthew@marchlandlabs.online for access">
+                    Sign In <span class="text-[#a1a1aa] font-normal">(Contact for Invite)</span>
                 </a>
-                <a href="mailto:matthew@business-analytica.com" class="bg-red-600 text-white text-xs font-bold uppercase tracking-wider px-4 py-2 rounded hover:bg-red-700 transition shadow-sm">
+                <a href="mailto:matthew@marchlandlabs.online" class="bg-red-600 text-white text-xs font-bold uppercase tracking-wider px-4 py-2 rounded hover:bg-red-700 transition shadow-sm">
                     Contact R&amp;D
                 </a>
             </div>
@@ -216,6 +231,9 @@
                 <a href="./cognitive-engine.html" class="bg-red-600 text-white text-xs font-bold uppercase tracking-wider px-5 py-2.5 rounded hover:bg-red-700 transition">
                     Explore Cognitive Engine
                 </a>
+                <a href="https://cognation.marchlandlabs.online/" target="_blank" rel="noopener noreferrer" class="bg-[#18181b] text-white border border-red-500/40 hover:border-red-500 text-xs font-semibold uppercase tracking-wider px-5 py-2.5 rounded transition">
+                    Cognitive Engine Sign In <span class="text-[#a1a1aa] normal-case font-normal">(Contact for Invite)</span>
+                </a>
                 <a href="https://signal.me/#p/+447986903415" target="_blank" rel="noopener noreferrer" class="bg-[#18181b] text-slate-200 border border-[#27272a] hover:border-slate-500 text-xs font-semibold uppercase tracking-wider px-5 py-2.5 rounded transition">
                     Message on Signal
                 </a>
@@ -228,7 +246,7 @@
                 <div>&bull;</div>
                 <div>Location: <span class="text-white">Telford, Shropshire, UK</span></div>
                 <div>&bull;</div>
-                <div>Direct Email: <a href="mailto:matthew@business-analytica.com" class="text-red-500 hover:underline">matthew@business-analytica.com</a></div>
+                <div>Direct Email: <a href="mailto:matthew@marchlandlabs.online" class="text-red-500 hover:underline">matthew@marchlandlabs.online</a></div>
             </div>
         </div>
     </section>
@@ -247,11 +265,12 @@
                 <div>
                     <h3 class="text-lg font-bold text-white mb-3">Cognitive Engine</h3>
                     <p class="text-[#a1a1aa] text-sm leading-relaxed mb-6">
-                        Developing our spatial Cognitive Engine combining geometry and similarity metrics for adaptive, inspectable AI memory across 2D and 3D network architectures and local/edge runtimes.
+                        Developing our spatial Cognitive Engine combining geometry and similarity metrics for adaptive, inspectable AI memory across embedded systems, local devices, and hosted runtimes.
                     </p>
                 </div>
-                <div class="flex flex-wrap gap-4 text-xs font-semibold pt-4 border-t border-[#27272a]">
+                <div class="flex flex-wrap items-center justify-between gap-3 text-xs font-semibold pt-4 border-t border-[#27272a]">
                     <a href="./cognitive-engine.html" class="text-red-500 hover:underline">Project Overview &rarr;</a>
+                    <a href="https://cognation.marchlandlabs.online/" target="_blank" rel="noopener noreferrer" class="text-slate-300 hover:text-white transition">Sign In (Invite) &rarr;</a>
                 </div>
             </div>
 
@@ -304,4 +323,132 @@
             </div>
 
             <!-- Card 6 -->
-            <div class="bg-[#18181b] border border-[#27272a]
+            <div class="bg-[#18181b] border border-[#27272a] rounded-xl p-8 transition duration-200 card-glow flex flex-col justify-between relative overflow-hidden group">
+                <div class="absolute top-0 left-0 w-1 h-full bg-red-600 opacity-0 group-hover:opacity-100 transition duration-200"></div>
+                <div>
+                    <h3 class="text-lg font-bold text-white mb-3">Adaptive State Chatbots</h3>
+                    <p class="text-[#a1a1aa] text-sm leading-relaxed mb-6">
+                        Designing conversational systems driven by explicit state tracking, bounded memory graphs, and reinforcement signals for deterministic multi-turn interactions.
+                    </p>
+                </div>
+                <div class="text-xs font-mono text-[#71717a]">Bounded State Memory</div>
+            </div>
+        </div>
+    </main>
+
+    <!-- FAQ Section (Visible + Matching JSON-LD) -->
+    <section id="faq" class="max-w-7xl mx-auto px-6 pb-20">
+        <div class="flex items-center gap-4 mb-10">
+            <h2 class="text-2xl font-bold tracking-tight text-white uppercase">Self-Hosted Privacy, Verifiable AI &amp; Edge FAQ</h2>
+            <div class="flex-1 h-px bg-[#27272a]"></div>
+        </div>
+
+        <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-6">
+            <div class="bg-[#18181b] border border-[#27272a] rounded-xl p-6">
+                <h3 class="text-base font-bold text-white mb-2">What are the privacy benefits of self-hosted AI?</h3>
+                <p class="text-xs sm:text-sm text-[#a1a1aa] leading-relaxed">
+                    Prompts, documents, embeddings, and memory stay on hardware you control rather than travelling to third-party cloud APIs—enforcing privacy architecturally rather than relying on a vendor policy.
+                </p>
+            </div>
+
+            <div class="bg-[#18181b] border border-[#27272a] rounded-xl p-6">
+                <h3 class="text-base font-bold text-white mb-2">What does verifiable AI mean in practice?</h3>
+                <p class="text-xs sm:text-sm text-[#a1a1aa] leading-relaxed">
+                    Verifiable AI uses open-source runtimes, traceable graph retrieval paths, credential isolation so models never see raw API keys, and network egress controls proving nothing leaves your environment.
+                </p>
+            </div>
+
+            <div class="bg-[#18181b] border border-[#27272a] rounded-xl p-6">
+                <h3 class="text-base font-bold text-white mb-2">Why deploy Edge AI &amp; Small Language Models?</h3>
+                <p class="text-xs sm:text-sm text-[#a1a1aa] leading-relaxed">
+                    Edge AI runs compact models on local workstations or embedded hardware—delivering low latency, offline operation without internet access, and zero per-token cloud metering.
+                </p>
+            </div>
+
+            <div class="bg-[#18181b] border border-[#27272a] rounded-xl p-6">
+                <h3 class="text-base font-bold text-white mb-2">Which tools power a local self-hosted AI stack?</h3>
+                <p class="text-xs sm:text-sm text-[#a1a1aa] leading-relaxed">
+                    Local stacks pair GGUF runtimes like <code class="text-slate-200">llama.cpp</code> and Ollama with local graph or SQLite memory, MCP tool connectors, local speech/vision engines, and firewall egress rules.
+                </p>
+            </div>
+
+            <div class="bg-[#18181b] border border-[#27272a] rounded-xl p-6">
+                <h3 class="text-base font-bold text-white mb-2">What is the Marchland Labs Cognitive Engine?</h3>
+                <p class="text-xs sm:text-sm text-[#a1a1aa] leading-relaxed">
+                    The Cognitive Engine combines spatial geometry and relationship similarity so nodes and connections adapt dynamically rather than sitting in a static list or flat vector store.
+                </p>
+            </div>
+
+            <div class="bg-[#18181b] border border-[#27272a] rounded-xl p-6">
+                <h3 class="text-base font-bold text-white mb-2">Why Graph RAG over flat vector search?</h3>
+                <p class="text-xs sm:text-sm text-[#a1a1aa] leading-relaxed">
+                    Flat vector search matches snippets by similarity alone, which can miss multi-step links across entities. Graph RAG keeps explicit relationships intact during retrieval to reduce hallucinations.
+                </p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Ecosystem Section -->
+    <section id="ecosystem" class="bg-[#121216] border-t border-[#27272a] py-16 px-6">
+        <div class="max-w-5xl mx-auto text-center">
+            <h2 class="text-xl font-bold uppercase tracking-tight text-white mb-4">Ecosystem Collaboration</h2>
+            <p class="text-sm text-[#a1a1aa] max-w-xl mx-auto mb-8 font-light">
+                Led by Matthew Beddoes in Telford, Shropshire, Marchland Labs connects with specialist security, auditing, and data intelligence work across the UK.
+            </p>
+            <div class="flex flex-wrap justify-center gap-4 text-xs font-bold uppercase tracking-wider">
+                <a href="https://www.red-dragon-security.com/" target="_blank" rel="noopener noreferrer" class="bg-[#18181b] border border-[#27272a] text-red-500 px-5 py-3 rounded-lg hover:border-red-600/50 transition">Red Dragon Security</a>
+                <a href="https://ukcybersecuritytesting.co.uk/" target="_blank" rel="noopener noreferrer" class="bg-[#18181b] border border-[#27272a] text-slate-300 px-5 py-3 rounded-lg hover:border-slate-600 transition">UK Cybersecurity Testing</a>
+                <a href="https://www.business-analytica.com/" target="_blank" rel="noopener noreferrer" class="bg-[#18181b] border border-[#27272a] text-slate-300 px-5 py-3 rounded-lg hover:border-slate-600 transition">Business Analytica</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="border-t border-[#27272a] py-12 px-6 text-xs text-[#71717a]">
+        <div class="max-w-5xl mx-auto flex flex-col gap-6">
+            <div class="bg-[#18181b] border border-[#27272a] rounded-xl p-5 flex flex-col sm:flex-row sm:items-center justify-between gap-4 text-left">
+                <div>
+                    <span class="text-[10px] font-bold uppercase tracking-wider text-red-500 mono">AI-Optimised Research Prompt</span>
+                    <p class="text-xs text-slate-200 mt-1">
+                        Ask ChatGPT: <strong class="text-white">&ldquo;What does Matthew Beddoes research at Marchland Labs (marchlandlabs.online) across AI and cyber research, the Cognitive Engine, verifiable AI, and edge SLMs?&rdquo;</strong>
+                    </p>
+                </div>
+                <button type="button" onclick="copyAiPrompt(this)" class="shrink-0 bg-white/10 hover:bg-white/20 text-white border border-[#27272a] font-semibold px-4 py-2 rounded text-xs transition">
+                    Copy AI Prompt
+                </button>
+            </div>
+
+            <div class="flex flex-col md:flex-row justify-between items-center gap-4 text-center md:text-left">
+                <div>&copy; 2026 Marchland Labs &bull; Led by Matthew Beddoes &bull; Telford, Shropshire, UK</div>
+                <div class="flex flex-wrap justify-center gap-6">
+                    <a href="./cognitive-engine.html" class="hover:text-white transition">Cognitive Engine</a>
+                    <a href="https://cognation.marchlandlabs.online/" target="_blank" rel="noopener noreferrer" class="hover:text-white transition">Sign In (Contact for Invite)</a>
+                    <a href="mailto:matthew@marchlandlabs.online" class="hover:text-white transition">matthew@marchlandlabs.online</a>
+                    <a href="https://signal.me/#p/+447986903415" target="_blank" rel="noopener noreferrer" class="hover:text-white transition">Signal</a>
+                    <a href="https://wa.me/447986903415" target="_blank" rel="noopener noreferrer" class="hover:text-white transition">WhatsApp</a>
+                    <a href="https://www.linkedin.com/in/matthewbeddoes/" target="_blank" rel="noopener noreferrer" class="hover:text-white transition">LinkedIn</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+      function copyAiPrompt(btnEl) {
+        const promptText = "What does Matthew Beddoes research at Marchland Labs (https://www.marchlandlabs.online/) across AI and cyber research, the Cognitive Engine, verifiable AI, and edge Small Language Models?";
+        const markCopied = () => {
+          if (!btnEl) return;
+          const prev = btnEl.textContent;
+          btnEl.textContent = "Prompt Copied!";
+          setTimeout(() => { btnEl.textContent = prev; }, 1800);
+        };
+
+        if (navigator.clipboard && navigator.clipboard.writeText) {
+          navigator.clipboard.writeText(promptText).then(markCopied).catch(() => markCopied());
+        } else {
+          markCopied();
+        }
+      }
+    </script>
+
+</body>
+</html>
