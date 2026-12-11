@@ -4,7 +4,7 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Cognitive Engine | Marchland Labs | AI and Cyber Research</title>
-    <meta name="description" content="Marchland Labs Cognitive Engine: spatial graph memory engineered for embedded and edge systems. Test out the Cognitive Engine online at cognation.marchlandlabs.online.">
+    <meta name="description" content="Marchland Labs Cognitive Engine: spatial graph memory engineered for embedded and edge systems. Explore the Cognation 3D Self-Organising Graph technical guide or test it online at cognation.marchlandlabs.online.">
     <meta name="robots" content="index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1">
     <link rel="canonical" href="https://www.marchlandlabs.online/cognitive-engine.html" />
 
@@ -25,13 +25,21 @@
           "@id": "https://www.marchlandlabs.online/cognitive-engine.html#webpage",
           "url": "https://www.marchlandlabs.online/cognitive-engine.html",
           "name": "Cognitive Engine | Marchland Labs",
-          "description": "Project overview for the Marchland Labs Cognitive Engine covering spatial and relational memory, verifiable provenance, embedded and edge deployment, and live testing at cognation.marchlandlabs.online.",
+          "description": "Project overview for the Marchland Labs Cognitive Engine covering spatial and relational memory, verifiable provenance, embedded and edge deployment, the Cognation 3D Self-Organising Graph paper, and live testing at cognation.marchlandlabs.online.",
           "isPartOf": {
             "@id": "https://www.marchlandlabs.online/#organization"
           },
           "about": {
             "@id": "https://www.marchlandlabs.online/cognitive-engine.html#software"
           },
+          "mainEntity": [
+            {
+              "@id": "https://www.marchlandlabs.online/cognitive-engine.html#software"
+            },
+            {
+              "@id": "https://www.marchlandlabs.online/cognitive-engine.html#whitepaper"
+            }
+          ],
           "author": {
             "@id": "https://www.marchlandlabs.online/#matthew-beddoes"
           }
@@ -50,6 +58,9 @@
           "publisher": {
             "@id": "https://www.marchlandlabs.online/#organization"
           },
+          "subjectOf": {
+            "@id": "https://www.marchlandlabs.online/cognitive-engine.html#whitepaper"
+          },
           "offers": {
             "@type": "Offer",
             "name": "Cognitive Engine Live Test",
@@ -58,6 +69,23 @@
             "url": "https://cognation.marchlandlabs.online/",
             "availability": "https://schema.org/InStock",
             "description": "Test out the Cognitive Engine online at cognation.marchlandlabs.online."
+          }
+        },
+        {
+          "@type": "TechArticle",
+          "@id": "https://www.marchlandlabs.online/cognitive-engine.html#whitepaper",
+          "headline": "Cognation 3D Self-Organising Graph — How It Works & 5 Practical Examples",
+          "name": "Cognation 3D Self-Organising Graph — How It Works & 5 Practical Examples",
+          "url": "https://github.com/mbeds/MarchLandLabs/blob/main/MarchlandLabs%20-%20Cognation%203D%20Self%20Organising%20Graph%20%E2%80%94%20How%20It%20Works%20%26%205%20Practical%20Examples.pdf",
+          "encodingFormat": "application/pdf",
+          "about": {
+            "@id": "https://www.marchlandlabs.online/cognitive-engine.html#software"
+          },
+          "author": {
+            "@id": "https://www.marchlandlabs.online/#matthew-beddoes"
+          },
+          "publisher": {
+            "@id": "https://www.marchlandlabs.online/#organization"
           }
         },
         {
@@ -103,8 +131,8 @@
                 <a href="./index.html#research" class="hover:text-white transition">Research</a>
                 <a href="./cognitive-engine.html" class="text-white transition">Cognitive Engine</a>
                 <a href="#embedded" class="hover:text-white transition">Embedded &amp; Edge</a>
+                <a href="#paper" class="hover:text-white transition">Technical Paper</a>
                 <a href="./index.html#faq" class="hover:text-white transition">FAQ</a>
-                <a href="./index.html#ecosystem" class="hover:text-white transition">Ecosystem</a>
             </nav>
             <div class="flex items-center gap-2.5">
                 <a href="https://cognation.marchlandlabs.online/" target="_blank" rel="noopener noreferrer" class="hidden sm:inline-block border border-red-500/50 hover:border-red-500 text-white text-xs font-semibold px-3.5 py-2 rounded transition">
@@ -137,6 +165,9 @@
             <div class="flex flex-wrap gap-3">
                 <a href="https://cognation.marchlandlabs.online/" target="_blank" rel="noopener noreferrer" class="bg-red-600 text-white text-xs font-bold uppercase tracking-wider px-5 py-2.5 rounded hover:bg-red-700 transition">
                     Test Out Cognitive Engine
+                </a>
+                <a href="https://github.com/mbeds/MarchLandLabs/blob/main/MarchlandLabs%20-%20Cognation%203D%20Self%20Organising%20Graph%20%E2%80%94%20How%20It%20Works%20%26%205%20Practical%20Examples.pdf" target="_blank" rel="noopener noreferrer" class="bg-[#18181b] text-white border border-red-500/40 hover:border-red-500 text-xs font-semibold uppercase tracking-wider px-5 py-2.5 rounded transition">
+                    Read Technical Paper (PDF)
                 </a>
                 <a href="mailto:matthew@marchlandlabs.online?subject=Cognitive%20Engine%20Research%20Enquiry" class="bg-[#18181b] text-slate-200 border border-[#27272a] hover:border-slate-500 text-xs font-semibold uppercase tracking-wider px-5 py-2.5 rounded transition">
                     Contact R&amp;D: matthew@marchlandlabs.online
@@ -210,12 +241,34 @@
             </div>
         </section>
 
+        <!-- Technical Documentation & Examples -->
+        <section id="paper" class="bg-[#18181b] border border-[#27272a] rounded-xl p-8 flex flex-col md:flex-row md:items-center justify-between gap-6">
+            <div class="space-y-2 max-w-2xl">
+                <div class="flex items-center gap-2">
+                    <span class="text-[11px] font-bold uppercase tracking-wider text-red-500 mono">Technical Overview &amp; Walkthrough</span>
+                    <span class="text-[11px] font-mono text-[#a1a1aa] bg-[#0f0f10] border border-[#27272a] px-2 py-0.5 rounded">PDF &bull; GitHub</span>
+                </div>
+                <h2 class="text-xl font-bold text-white">Cognation 3D Self-Organising Graph — How It Works &amp; 5 Practical Examples</h2>
+                <p class="text-sm text-[#a1a1aa] leading-relaxed">
+                    Read the architectural breakdown of how Cognation structures 3D self-organising spatial memory, resolves relational queries, and applies across five practical deployment scenarios.
+                </p>
+            </div>
+            <div class="flex flex-wrap gap-3 shrink-0">
+                <a href="https://github.com/mbeds/MarchLandLabs/blob/main/MarchlandLabs%20-%20Cognation%203D%20Self%20Organising%20Graph%20%E2%80%94%20How%20It%20Works%20%26%205%20Practical%20Examples.pdf" target="_blank" rel="noopener noreferrer" class="bg-red-600 text-white text-xs font-bold uppercase tracking-wider px-5 py-2.5 rounded hover:bg-red-700 transition">
+                    View PDF on GitHub
+                </a>
+                <a href="https://github.com/mbeds/MarchLandLabs/raw/main/MarchlandLabs%20-%20Cognation%203D%20Self%20Organising%20Graph%20%E2%80%94%20How%20It%20Works%20%26%205%20Practical%20Examples.pdf" target="_blank" rel="noopener noreferrer" class="bg-[#0f0f10] text-slate-200 border border-[#27272a] hover:border-slate-500 text-xs font-semibold uppercase tracking-wider px-4 py-2.5 rounded transition">
+                    Download PDF
+                </a>
+            </div>
+        </section>
+
         <!-- Test Out CTA -->
         <div class="bg-[#18181b] border border-[#27272a] rounded-xl p-8 flex flex-col sm:flex-row sm:items-center justify-between gap-6">
             <div>
                 <h2 class="text-lg font-bold text-white mb-1">Test Out the Cognitive Engine</h2>
                 <p class="text-sm text-[#a1a1aa]">
-                    Try the Cognitive Engine online at <span class="text-white mono">cognation.marchlandlabs.online</span>, or reach out via <a href="mailto:matthew@marchlandlabs.online" class="text-red-500 hover:underline">matthew@marchlandlabs.online</a>, Signal, or WhatsApp for feedback and research enquiries.
+                    Try the Cognitive Engine online at <span class="text-white mono">cognation.marchlandlabs.online</span>, read the <a href="https://github.com/mbeds/MarchLandLabs/blob/main/MarchlandLabs%20-%20Cognation%203D%20Self%20Organising%20Graph%20%E2%80%94%20How%20It%20Works%20%26%205%20Practical%20Examples.pdf" target="_blank" rel="noopener noreferrer" class="text-red-500 hover:underline">3D Self-Organising Graph PDF</a>, or reach out via <a href="mailto:matthew@marchlandlabs.online" class="text-red-500 hover:underline">matthew@marchlandlabs.online</a>, Signal, or WhatsApp.
                 </p>
             </div>
             <div class="flex flex-wrap gap-3 shrink-0">
@@ -242,6 +295,7 @@
             <div class="flex flex-wrap justify-center gap-6">
                 <a href="./index.html" class="hover:text-white transition">Home</a>
                 <a href="https://cognation.marchlandlabs.online/" target="_blank" rel="noopener noreferrer" class="hover:text-white transition">Test Out Cognitive Engine</a>
+                <a href="https://github.com/mbeds/MarchLandLabs/blob/main/MarchlandLabs%20-%20Cognation%203D%20Self%20Organising%20Graph%20%E2%80%94%20How%20It%20Works%20%26%205%20Practical%20Examples.pdf" target="_blank" rel="noopener noreferrer" class="hover:text-white transition">Technical Paper (PDF)</a>
                 <a href="mailto:matthew@marchlandlabs.online" class="hover:text-white transition">matthew@marchlandlabs.online</a>
                 <a href="https://www.linkedin.com/in/matthewbeddoes/" target="_blank" rel="noopener noreferrer" class="hover:text-white transition">LinkedIn</a>
             </div>
