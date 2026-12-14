@@ -7,6 +7,7 @@
     <meta name="description" content="Marchland Labs in Telford, Shropshire, led by Matthew Beddoes—built for investors, IT consultants, and tech specialists across AI Generative Research, Cognitive AI, Self Organising Graphs, AI Agents, Custom Neural Networks, AI Website Optimisation, Website Chatbots, and the Cognation Knowledgebase.">
     <meta name="robots" content="index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1">
     <link rel="canonical" href="https://www.marchlandlabs.online/" />
+    <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='215 150 370 320'%3E%3Crect fill='%230e1013' x='215' y='150' width='370' height='320' rx='48'/%3E%3Cg stroke='%23c81e32' stroke-width='8' stroke-linecap='round'%3E%3Cline x1='255' y1='190' x2='325' y2='190'/%3E%3Cline x1='475' y1='190' x2='545' y2='190'/%3E%3Cline x1='255' y1='190' x2='255' y2='430'/%3E%3Cline x1='325' y1='190' x2='325' y2='430'/%3E%3Cline x1='475' y1='190' x2='475' y2='430'/%3E%3Cline x1='545' y1='190' x2='545' y2='430'/%3E%3Cline x1='325' y1='190' x2='400' y2='285'/%3E%3Cline x1='475' y1='190' x2='400' y2='285'/%3E%3Cline x1='325' y1='295' x2='400' y2='395'/%3E%3Cline x1='475' y1='295' x2='400' y2='395'/%3E%3C/g%3E%3Cpolyline points='255,190 300,255 325,430' stroke='%23ffffff' stroke-width='10' fill='none' stroke-linecap='round'/%3E%3Cpolyline points='325,295 400,335 475,295' stroke='%23ffffff' stroke-width='10' fill='none' stroke-linecap='round'/%3E%3Cpolyline points='545,190 500,255 475,430' stroke='%23ffffff' stroke-width='10' fill='none' stroke-linecap='round'/%3E%3C/svg%3E" />
 
     <!-- Open Graph -->
     <meta property="og:type" content="website">
@@ -150,18 +151,121 @@
     <style>
         body { font-family: 'Inter', sans-serif; }
         .mono { font-family: 'JetBrains Mono', monospace; }
-        .hero-gradient { background: radial-gradient(circle at 50% 20%, rgba(204, 0, 0, 0.1) 0%, rgba(15, 15, 16, 1) 70%); }
-        .card-glow:hover { box-shadow: 0 10px 30px -10px rgba(204, 0, 0, 0.22); }
+        .hero-gradient {
+            background:
+                radial-gradient(circle at 78% 36%, rgba(200, 30, 50, 0.16) 0%, rgba(14, 16, 19, 0) 48%),
+                radial-gradient(circle at 20% 15%, rgba(225, 29, 56, 0.08) 0%, #0e1013 70%);
+        }
+        .card-glow:hover {
+            border-color: rgba(225, 29, 56, 0.45);
+            box-shadow: 0 12px 32px -12px rgba(200, 30, 50, 0.25);
+        }
+        .hero-mark-card {
+            background: linear-gradient(180deg, rgba(24, 24, 27, 0.92) 0%, rgba(14, 16, 19, 0.96) 100%);
+            box-shadow: 0 20px 50px -20px rgba(0, 0, 0, 0.85), 0 0 0 1px rgba(255, 255, 255, 0.05);
+        }
     </style>
 </head>
-<body class="bg-[#0f0f10] text-[#f4f4f5] leading-normal selection:bg-red-600 selection:text-white">
+<body class="bg-[#0e1013] text-[#f4f4f5] leading-normal selection:bg-red-600 selection:text-white">
+
+    <!-- Reusable Marchland Labs Spatial Graph Mark Definition -->
+    <svg xmlns="http://www.w3.org/2000/svg" class="hidden" aria-hidden="true">
+        <defs>
+            <g id="marchland-graph-mark" stroke-linecap="round" stroke-linejoin="round">
+                <g stroke="#c81e32" stroke-width="5.5">
+                    <line x1="255" y1="190" x2="325" y2="190" />
+                    <line x1="475" y1="190" x2="545" y2="190" />
+                    <line x1="255" y1="190" x2="255" y2="430" />
+                    <line x1="325" y1="190" x2="325" y2="430" />
+                    <line x1="475" y1="190" x2="475" y2="430" />
+                    <line x1="545" y1="190" x2="545" y2="430" />
+                    <line x1="255" y1="430" x2="325" y2="430" />
+                    <line x1="475" y1="430" x2="545" y2="430" />
+
+                    <line x1="325" y1="190" x2="400" y2="285" />
+                    <line x1="475" y1="190" x2="400" y2="285" />
+                    <line x1="325" y1="295" x2="400" y2="395" />
+                    <line x1="475" y1="295" x2="400" y2="395" />
+
+                    <line x1="255" y1="190" x2="300" y2="255" />
+                    <line x1="325" y1="190" x2="300" y2="255" />
+                    <line x1="325" y1="190" x2="352" y2="265" />
+                    <line x1="255" y1="190" x2="352" y2="265" />
+                    <line x1="300" y1="255" x2="352" y2="265" />
+                    <line x1="300" y1="255" x2="255" y2="310" />
+                    <line x1="300" y1="255" x2="325" y2="295" />
+                    <line x1="352" y1="265" x2="325" y2="295" />
+                    <line x1="352" y1="265" x2="400" y2="285" />
+                    <line x1="255" y1="310" x2="325" y2="295" />
+                    <line x1="255" y1="310" x2="325" y2="430" />
+                    <line x1="255" y1="310" x2="255" y2="430" />
+                    <line x1="325" y1="295" x2="255" y2="430" />
+                    <line x1="352" y1="265" x2="400" y2="335" />
+
+                    <line x1="545" y1="190" x2="500" y2="255" />
+                    <line x1="475" y1="190" x2="500" y2="255" />
+                    <line x1="475" y1="190" x2="448" y2="265" />
+                    <line x1="545" y1="190" x2="448" y2="265" />
+                    <line x1="500" y1="255" x2="448" y2="265" />
+                    <line x1="500" y1="255" x2="545" y2="310" />
+                    <line x1="500" y1="255" x2="475" y2="295" />
+                    <line x1="448" y1="265" x2="475" y2="295" />
+                    <line x1="448" y1="265" x2="400" y2="285" />
+                    <line x1="545" y1="310" x2="475" y2="295" />
+                    <line x1="545" y1="310" x2="475" y2="430" />
+                    <line x1="545" y1="310" x2="545" y2="430" />
+                    <line x1="475" y1="295" x2="545" y2="430" />
+                    <line x1="448" y1="265" x2="400" y2="335" />
+
+                    <line x1="352" y1="265" x2="400" y2="395" />
+                    <line x1="448" y1="265" x2="400" y2="395" />
+                    <line x1="400" y1="335" x2="400" y2="395" />
+                    <line x1="325" y1="295" x2="448" y2="265" />
+                    <line x1="475" y1="295" x2="352" y2="265" />
+                </g>
+
+                <g stroke="#ffffff" stroke-width="6.5" fill="none">
+                    <polyline points="255,190 300,255 325,430" />
+                    <polyline points="325,295 400,335 475,295" />
+                    <polyline points="545,190 500,255 475,430" />
+                </g>
+
+                <g fill="#e11d38">
+                    <circle cx="255" cy="190" r="8" />
+                    <circle cx="545" cy="190" r="8" />
+                    <circle cx="352" cy="265" r="8" />
+                    <circle cx="448" cy="265" r="8" />
+                    <circle cx="255" cy="310" r="8" />
+                    <circle cx="545" cy="310" r="8" />
+                    <circle cx="400" cy="335" r="8" />
+                    <circle cx="400" cy="395" r="8" />
+                    <circle cx="325" cy="430" r="8" />
+                    <circle cx="475" cy="430" r="8" />
+                </g>
+
+                <g fill="#ffffff">
+                    <circle cx="325" cy="190" r="8" />
+                    <circle cx="475" cy="190" r="8" />
+                    <circle cx="300" cy="255" r="8" />
+                    <circle cx="500" cy="255" r="8" />
+                    <circle cx="400" cy="285" r="8" />
+                    <circle cx="325" cy="295" r="8" />
+                    <circle cx="475" cy="295" r="8" />
+                    <circle cx="255" cy="430" r="8" />
+                    <circle cx="545" cy="430" r="8" />
+                </g>
+            </g>
+        </defs>
+    </svg>
 
     <!-- Header -->
-    <header class="border-b border-[#27272a] bg-[#18181b]/85 backdrop-blur-md sticky top-0 z-50 px-6 py-4">
+    <header class="border-b border-[#27272a] bg-[#0e1013]/90 backdrop-blur-md sticky top-0 z-50 px-6 py-3.5">
         <div class="max-w-7xl mx-auto flex justify-between items-center gap-4">
-            <a href="./index.html" class="text-lg font-bold tracking-tight text-white flex items-center gap-2">
-                <span class="w-2.5 h-2.5 bg-red-600 rounded-sm inline-block"></span>
-                Marchland<span class="text-red-600">Labs</span>
+            <a href="./index.html" class="text-lg font-bold tracking-tight text-white flex items-center gap-2.5">
+                <svg viewBox="235 170 330 280" class="w-8 h-7 shrink-0" aria-hidden="true">
+                    <use href="#marchland-graph-mark"></use>
+                </svg>
+                <span>Marchland<span class="text-red-500">Labs</span></span>
             </a>
             <nav aria-label="Primary Navigation" class="hidden md:flex items-center gap-6 text-sm font-medium text-[#a1a1aa]">
                 <a href="#audiences" class="hover:text-white transition">Who It&rsquo;s For</a>
@@ -171,10 +275,10 @@
                 <a href="#ecosystem" class="hover:text-white transition">Ecosystem</a>
             </nav>
             <div class="flex items-center gap-2.5">
-                <a href="https://cognation.marchlandlabs.online/" target="_blank" rel="noopener noreferrer" class="hidden sm:inline-block border border-red-500/50 hover:border-red-500 text-white text-xs font-semibold px-3.5 py-2 rounded transition">
+                <a href="https://cognation.marchlandlabs.online/" target="_blank" rel="noopener noreferrer" class="hidden sm:inline-block border border-red-500/40 hover:border-red-500 bg-[#18181b] text-white text-xs font-semibold px-3.5 py-2 rounded transition">
                     Cognation Workspace
                 </a>
-                <a href="mailto:matthew@marchlandlabs.online" class="bg-red-600 text-white text-xs font-bold uppercase tracking-wider px-4 py-2 rounded hover:bg-red-700 transition shadow-sm">
+                <a href="mailto:matthew@marchlandlabs.online" class="bg-[#c81e32] text-white text-xs font-bold uppercase tracking-wider px-4 py-2 rounded hover:bg-[#e11d38] transition shadow-sm">
                     Email R&amp;D
                 </a>
             </div>
@@ -182,34 +286,51 @@
     </header>
 
     <!-- Hero Section -->
-    <section class="hero-gradient pt-24 pb-16 px-6 border-b border-[#27272a]">
-        <div class="max-w-5xl mx-auto">
-            <div class="inline-block bg-red-950/40 text-red-500 border border-red-500/20 px-3 py-1 rounded-full text-xs font-semibold uppercase tracking-wider mb-6 mono">
-                Generative &amp; Cognitive AI &bull; Agents, Neural Networks &amp; Cognation &bull; Telford, Shropshire
+    <section class="hero-gradient pt-20 pb-16 px-6 border-b border-[#27272a]">
+        <div class="max-w-7xl mx-auto grid lg:grid-cols-12 gap-10 items-center">
+            <div class="lg:col-span-8">
+                <div class="inline-block bg-red-950/50 text-red-400 border border-red-500/25 px-3 py-1 rounded-full text-xs font-semibold uppercase tracking-wider mb-6 mono">
+                    Generative &amp; Cognitive AI &bull; Agents, Neural Networks &amp; Cognation &bull; Telford, Shropshire
+                </div>
+                <h1 class="text-4xl md:text-6xl font-extrabold tracking-tight mb-6 leading-tight text-white">
+                    Practical AI Research &amp; <br><span class="text-red-500">Applied Systems Engineering</span>
+                </h1>
+                <p class="text-lg text-[#a1a1aa] max-w-2xl mb-8 leading-relaxed font-light">
+                    Led by <strong>Matthew Beddoes</strong> in <strong>Telford, Shropshire</strong>, Marchland Labs turns deep technical research into clear, usable architectures—spanning generative and cognitive AI, agent pipelines, custom neural networks, AI-ready web optimisation, website chatbots, and the <strong>Cognation Knowledgebase (Workspace) (Chatbot)</strong>.
+                </p>
+                <div class="flex flex-wrap gap-3 mb-8">
+                    <a href="https://cognation.marchlandlabs.online/" target="_blank" rel="noopener noreferrer" class="bg-[#c81e32] text-white text-xs font-bold uppercase tracking-wider px-5 py-2.5 rounded hover:bg-[#e11d38] transition">
+                        Open Cognation Knowledgebase
+                    </a>
+                    <a href="#research" class="bg-[#18181b] text-white border border-[#27272a] hover:border-red-500/60 text-xs font-semibold uppercase tracking-wider px-5 py-2.5 rounded transition">
+                        View Research &amp; Capabilities
+                    </a>
+                    <a href="mailto:matthew@marchlandlabs.online" class="bg-[#18181b] text-slate-200 border border-[#27272a] hover:border-slate-500 text-xs font-semibold uppercase tracking-wider px-5 py-2.5 rounded transition">
+                        Email: matthew@marchlandlabs.online
+                    </a>
+                </div>
+                <div class="flex flex-wrap gap-4 text-xs font-mono text-[#a1a1aa] border-t border-[#27272a] pt-6">
+                    <div>Lead: <span class="text-white">Matthew Beddoes</span></div>
+                    <div>&bull;</div>
+                    <div>Base: <span class="text-white">Telford, Shropshire, UK</span></div>
+                    <div>&bull;</div>
+                    <div>Email: <a href="mailto:matthew@marchlandlabs.online" class="text-red-400 hover:underline">matthew@marchlandlabs.online</a></div>
+                </div>
             </div>
-            <h1 class="text-4xl md:text-6xl font-extrabold tracking-tight mb-6 leading-tight">
-                Practical AI Research &amp; <br><span class="text-red-600">Applied Systems Engineering</span>
-            </h1>
-            <p class="text-lg text-[#a1a1aa] max-w-2xl mb-8 leading-relaxed font-light">
-                Led by <strong>Matthew Beddoes</strong> in <strong>Telford, Shropshire</strong>, Marchland Labs turns deep technical research into clear, usable architectures—spanning generative and cognitive AI, agent pipelines, custom neural networks, AI-ready web optimisation, website chatbots, and the <strong>Cognation Knowledgebase (Workspace) (Chatbot)</strong>.
-            </p>
-            <div class="flex flex-wrap gap-3 mb-8">
-                <a href="https://cognation.marchlandlabs.online/" target="_blank" rel="noopener noreferrer" class="bg-red-600 text-white text-xs font-bold uppercase tracking-wider px-5 py-2.5 rounded hover:bg-red-700 transition">
-                    Open Cognation Knowledgebase
-                </a>
-                <a href="#research" class="bg-[#18181b] text-white border border-[#27272a] hover:border-red-500/60 text-xs font-semibold uppercase tracking-wider px-5 py-2.5 rounded transition">
-                    View Research &amp; Capabilities
-                </a>
-                <a href="mailto:matthew@marchlandlabs.online" class="bg-[#18181b] text-slate-200 border border-[#27272a] hover:border-slate-500 text-xs font-semibold uppercase tracking-wider px-5 py-2.5 rounded transition">
-                    Email: matthew@marchlandlabs.online
-                </a>
-            </div>
-            <div class="flex flex-wrap gap-4 text-xs font-mono text-[#a1a1aa] border-t border-[#27272a] pt-6">
-                <div>Lead: <span class="text-white">Matthew Beddoes</span></div>
-                <div>&bull;</div>
-                <div>Base: <span class="text-white">Telford, Shropshire, UK</span></div>
-                <div>&bull;</div>
-                <div>Email: <a href="mailto:matthew@marchlandlabs.online" class="text-red-500 hover:underline">matthew@marchlandlabs.online</a></div>
+
+            <!-- Spatial Graph Mark Showcase -->
+            <div class="lg:col-span-4">
+                <div class="hero-mark-card border border-[#27272a] rounded-2xl p-6 flex flex-col items-center text-center">
+                    <div class="w-44 h-40 rounded-xl bg-[#0e1013] border border-[#27272a] flex items-center justify-center p-3 mb-4">
+                        <svg viewBox="235 170 330 280" class="w-full h-full" role="img" aria-label="Marchland Labs spatial graph M emblem">
+                            <use href="#marchland-graph-mark"></use>
+                        </svg>
+                    </div>
+                    <div class="text-xs font-bold uppercase tracking-[0.2em] text-red-500 mono mb-1">MARCHLAND LABS</div>
+                    <p class="text-xs text-[#a1a1aa] leading-relaxed">
+                        Self-organising graph topology, structured memory, and local-first AI engineering.
+                    </p>
+                </div>
             </div>
         </div>
     </section>
@@ -251,7 +372,7 @@
         <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-6">
             <!-- 1. AI Generative Research -->
             <div class="bg-[#18181b] border border-[#27272a] rounded-xl p-8 transition duration-200 card-glow flex flex-col justify-between relative overflow-hidden group">
-                <div class="absolute top-0 left-0 w-1 h-full bg-red-600 opacity-0 group-hover:opacity-100 transition duration-200"></div>
+                <div class="absolute top-0 left-0 w-1 h-full bg-[#c81e32] opacity-0 group-hover:opacity-100 transition duration-200"></div>
                 <div>
                     <h3 class="text-lg font-bold text-white mb-3">AI Generative Research</h3>
                     <p class="text-[#a1a1aa] text-sm leading-relaxed mb-4">
@@ -267,7 +388,7 @@
 
             <!-- 2. Cognitive AI Research -->
             <div class="bg-[#18181b] border border-[#27272a] rounded-xl p-8 transition duration-200 card-glow flex flex-col justify-between relative overflow-hidden group">
-                <div class="absolute top-0 left-0 w-1 h-full bg-red-600 opacity-0 group-hover:opacity-100 transition duration-200"></div>
+                <div class="absolute top-0 left-0 w-1 h-full bg-[#c81e32] opacity-0 group-hover:opacity-100 transition duration-200"></div>
                 <div>
                     <h3 class="text-lg font-bold text-white mb-3">Cognitive AI Research</h3>
                     <p class="text-[#a1a1aa] text-sm leading-relaxed mb-4">
@@ -283,7 +404,7 @@
 
             <!-- 3. AI Agents and Pipelines -->
             <div class="bg-[#18181b] border border-[#27272a] rounded-xl p-8 transition duration-200 card-glow flex flex-col justify-between relative overflow-hidden group">
-                <div class="absolute top-0 left-0 w-1 h-full bg-red-600 opacity-0 group-hover:opacity-100 transition duration-200"></div>
+                <div class="absolute top-0 left-0 w-1 h-full bg-[#c81e32] opacity-0 group-hover:opacity-100 transition duration-200"></div>
                 <div>
                     <h3 class="text-lg font-bold text-white mb-3">AI Agents and Pipelines</h3>
                     <p class="text-[#a1a1aa] text-sm leading-relaxed mb-6">
@@ -295,7 +416,7 @@
 
             <!-- 4. Object Detection and Recognition -->
             <div class="bg-[#18181b] border border-[#27272a] rounded-xl p-8 transition duration-200 card-glow flex flex-col justify-between relative overflow-hidden group">
-                <div class="absolute top-0 left-0 w-1 h-full bg-red-600 opacity-0 group-hover:opacity-100 transition duration-200"></div>
+                <div class="absolute top-0 left-0 w-1 h-full bg-[#c81e32] opacity-0 group-hover:opacity-100 transition duration-200"></div>
                 <div>
                     <h3 class="text-lg font-bold text-white mb-3">Object Detection and Recognition</h3>
                     <p class="text-[#a1a1aa] text-sm leading-relaxed mb-6">
@@ -307,7 +428,7 @@
 
             <!-- 5. Custom Neural Networks -->
             <div class="bg-[#18181b] border border-[#27272a] rounded-xl p-8 transition duration-200 card-glow flex flex-col justify-between relative overflow-hidden group">
-                <div class="absolute top-0 left-0 w-1 h-full bg-red-600 opacity-0 group-hover:opacity-100 transition duration-200"></div>
+                <div class="absolute top-0 left-0 w-1 h-full bg-[#c81e32] opacity-0 group-hover:opacity-100 transition duration-200"></div>
                 <div>
                     <h3 class="text-lg font-bold text-white mb-3">Custom Neural Networks</h3>
                     <p class="text-[#a1a1aa] text-sm leading-relaxed mb-6">
@@ -319,7 +440,7 @@
 
             <!-- 6. AI Website Optimisation -->
             <div class="bg-[#18181b] border border-[#27272a] rounded-xl p-8 transition duration-200 card-glow flex flex-col justify-between relative overflow-hidden group">
-                <div class="absolute top-0 left-0 w-1 h-full bg-red-600 opacity-0 group-hover:opacity-100 transition duration-200"></div>
+                <div class="absolute top-0 left-0 w-1 h-full bg-[#c81e32] opacity-0 group-hover:opacity-100 transition duration-200"></div>
                 <div>
                     <h3 class="text-lg font-bold text-white mb-3">AI Website Optimisation</h3>
                     <p class="text-[#a1a1aa] text-sm leading-relaxed mb-6">
@@ -331,7 +452,7 @@
 
             <!-- 7. AI Chatbots for websites -->
             <div class="bg-[#18181b] border border-[#27272a] rounded-xl p-8 transition duration-200 card-glow flex flex-col justify-between relative overflow-hidden group">
-                <div class="absolute top-0 left-0 w-1 h-full bg-red-600 opacity-0 group-hover:opacity-100 transition duration-200"></div>
+                <div class="absolute top-0 left-0 w-1 h-full bg-[#c81e32] opacity-0 group-hover:opacity-100 transition duration-200"></div>
                 <div>
                     <h3 class="text-lg font-bold text-white mb-3">AI Chatbots for Websites</h3>
                     <p class="text-[#a1a1aa] text-sm leading-relaxed mb-6">
@@ -343,7 +464,7 @@
 
             <!-- 8. Cognation knowledgebase (Workspace) (Chatbot) -->
             <div class="bg-[#18181b] border border-red-500/40 rounded-xl p-8 transition duration-200 card-glow flex flex-col justify-between relative overflow-hidden group lg:col-span-2">
-                <div class="absolute top-0 left-0 w-1 h-full bg-red-600 opacity-100 transition duration-200"></div>
+                <div class="absolute top-0 left-0 w-1 h-full bg-[#c81e32] opacity-100 transition duration-200"></div>
                 <div>
                     <div class="text-[11px] font-bold uppercase tracking-wider text-red-500 mono mb-1.5">Flagship Knowledge System</div>
                     <h3 class="text-xl font-bold text-white mb-3">Cognation Knowledgebase (Workspace) (Chatbot)</h3>
@@ -352,7 +473,7 @@
                     </p>
                 </div>
                 <div class="flex flex-wrap items-center justify-between gap-4 text-xs font-semibold pt-4 border-t border-[#27272a]">
-                    <a href="https://cognation.marchlandlabs.online/" target="_blank" rel="noopener noreferrer" class="text-red-500 hover:underline">Launch Cognation Workspace &rarr;</a>
+                    <a href="https://cognation.marchlandlabs.online/" target="_blank" rel="noopener noreferrer" class="text-red-400 hover:underline">Launch Cognation Workspace &rarr;</a>
                     <a href="./cognitive-engine.html" class="text-slate-300 hover:text-white transition">Read Cognitive Engine Notes &rarr;</a>
                 </div>
             </div>
@@ -405,7 +526,7 @@
             <div class="bg-[#18181b] border border-[#27272a] rounded-xl p-6">
                 <h3 class="text-base font-bold text-white mb-2">What is the Cognation Knowledgebase?</h3>
                 <p class="text-xs sm:text-sm text-[#a1a1aa] leading-relaxed">
-                    The <strong class="text-slate-200">Cognation Knowledgebase (Workspace) (Chatbot)</strong> brings workspace organisation and chat together—explore it at <a href="https://cognation.marchlandlabs.online/" target="_blank" rel="noopener noreferrer" class="text-red-500 hover:underline">cognation.marchlandlabs.online</a>.
+                    The <strong class="text-slate-200">Cognation Knowledgebase (Workspace) (Chatbot)</strong> brings workspace organisation and chat together—explore it at <a href="https://cognation.marchlandlabs.online/" target="_blank" rel="noopener noreferrer" class="text-red-400 hover:underline">cognation.marchlandlabs.online</a>.
                 </p>
             </div>
         </div>
@@ -419,7 +540,7 @@
                 Led by Matthew Beddoes in Telford, Shropshire, Marchland Labs sits alongside specialist security, testing, and corporate/asset data intelligence practices across the UK.
             </p>
             <div class="flex flex-wrap justify-center gap-4 text-xs font-bold uppercase tracking-wider">
-                <a href="https://www.red-dragon-security.com/" target="_blank" rel="noopener noreferrer" class="bg-[#18181b] border border-[#27272a] text-red-500 px-5 py-3 rounded-lg hover:border-red-600/50 transition">Red Dragon Security</a>
+                <a href="https://www.red-dragon-security.com/" target="_blank" rel="noopener noreferrer" class="bg-[#18181b] border border-[#27272a] text-red-400 px-5 py-3 rounded-lg hover:border-red-600/50 transition">Red Dragon Security</a>
                 <a href="https://ukcybersecuritytesting.co.uk/" target="_blank" rel="noopener noreferrer" class="bg-[#18181b] border border-[#27272a] text-slate-300 px-5 py-3 rounded-lg hover:border-slate-600 transition">UK Cybersecurity Testing</a>
                 <a href="https://www.business-analytica.com/" target="_blank" rel="noopener noreferrer" class="bg-[#18181b] border border-[#27272a] text-slate-300 px-5 py-3 rounded-lg hover:border-slate-600 transition">Business Analytica</a>
             </div>
@@ -442,7 +563,12 @@
             </div>
 
             <div class="flex flex-col md:flex-row justify-between items-center gap-4 text-center md:text-left">
-                <div>&copy; 2026 Marchland Labs &bull; Led by Matthew Beddoes &bull; Telford, Shropshire, UK</div>
+                <div class="flex items-center gap-2.5">
+                    <svg viewBox="235 170 330 280" class="w-5 h-4 shrink-0 opacity-85" aria-hidden="true">
+                        <use href="#marchland-graph-mark"></use>
+                    </svg>
+                    <span>&copy; 2026 Marchland Labs &bull; Led by Matthew Beddoes &bull; Telford, Shropshire, UK</span>
+                </div>
                 <div class="flex flex-wrap justify-center gap-6">
                     <a href="./cognitive-engine.html" class="hover:text-white transition">Cognitive Engine</a>
                     <a href="https://cognation.marchlandlabs.online/" target="_blank" rel="noopener noreferrer" class="hover:text-white transition">Cognation Knowledgebase</a>
